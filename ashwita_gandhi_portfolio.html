@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Ashwita Gandhi — Senior Performance Engineer with 8+ years. Expert in LoadRunner, JMeter, APM, Azure OpenAI, cloud observability. Available for senior roles."/>
+<meta name="keywords" content="Senior Performance Engineer, LoadRunner, JMeter, Performance Testing, APM, Grafana, Splunk, AppDynamics, Azure OpenAI, NFR, LLM Performance Testing, Pune"/>
+<meta property="og:title" content="Ashwita Gandhi | Senior Performance Engineer"/>
+<meta property="og:description" content="8+ years delivering zero-downtime releases through precision performance engineering. Open to senior roles."/>
+<title>Ashwita Gandhi | Senior Performance Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --navy:#0A0F1E;--navy-light:#111827;--card:#141C2E;--card-hover:#1A2744;
+  --cyan:#00D4FF;--cyan-dim:rgba(0,212,255,0.12);--cyan-border:rgba(0,212,255,0.25);
+  --white:#F0F6FF;--gray:#8892A4;--gray-light:#B8C4D4;
+  --green:#00E5A0;--amber:#FFB800;--red:#FF4D6D;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--navy);color:var(--white);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,15,30,0.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--cyan-border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:64px;}
+.nav-logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem;color:var(--cyan);letter-spacing:-0.02em;}
+.nav-links{display:flex;gap:2rem;list-style:none;}
+.nav-links a{color:var(--gray-light);text-decoration:none;font-size:0.85rem;font-weight:500;transition:color 0.2s;letter-spacing:0.04em;text-transform:uppercase;}
+.nav-links a:hover{color:var(--cyan);}
+.nav-cta{background:var(--cyan);color:var(--navy);padding:0.45rem 1.2rem;border-radius:6px;font-weight:600;font-size:0.82rem;text-decoration:none;transition:opacity 0.2s;white-space:nowrap;}
+.nav-cta:hover{opacity:0.85;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);border-radius:2px;}
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px 2rem 4rem;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-200px;right:-200px;width:700px;height:700px;background:radial-gradient(circle,rgba(0,212,255,0.08) 0%,transparent 70%);pointer-events:none;}
+.hero::after{content:'';position:absolute;bottom:-100px;left:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(0,229,160,0.05) 0%,transparent 70%);pointer-events:none;}
+.hero-inner{max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:0.5rem;background:var(--cyan-dim);border:1px solid var(--cyan-border);border-radius:100px;padding:0.35rem 1rem;font-size:0.78rem;color:var(--cyan);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:1.5rem;}
+.hero-eyebrow::before{content:'';width:7px;height:7px;background:var(--cyan);border-radius:50%;animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.4;transform:scale(0.8)}}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.4rem,5vw,3.6rem);font-weight:700;line-height:1.1;letter-spacing:-0.03em;margin-bottom:1rem;}
+.hero h1 span{color:var(--cyan);}
+.hero-sub{font-size:1.05rem;color:var(--gray-light);line-height:1.7;margin-bottom:2rem;max-width:520px;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:2.5rem;}
+.tag{background:var(--card);border:1px solid rgba(255,255,255,0.08);border-radius:6px;padding:0.3rem 0.75rem;font-size:0.78rem;color:var(--gray-light);font-weight:500;}
+.hero-btns{display:flex;flex-wrap:wrap;gap:0.75rem;}
+.btn-primary{background:var(--cyan);color:var(--navy);padding:0.75rem 1.75rem;border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;transition:all 0.2s;display:inline-flex;align-items:center;gap:0.5rem;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,212,255,0.35);}
+.btn-ghost{background:transparent;color:var(--white);padding:0.75rem 1.75rem;border-radius:8px;font-weight:600;font-size:0.9rem;text-decoration:none;border:1px solid rgba(255,255,255,0.2);transition:all 0.2s;display:inline-flex;align-items:center;gap:0.5rem;}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--cyan);}
+.hero-metrics{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.metric-card{background:var(--card);border:1px solid var(--cyan-border);border-radius:12px;padding:1.25rem;position:relative;overflow:hidden;transition:transform 0.3s,border-color 0.3s;}
+.metric-card:hover{transform:translateY(-3px);border-color:var(--cyan);}
+.metric-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),transparent);}
+.metric-card.green::before{background:linear-gradient(90deg,var(--green),transparent);}
+.metric-card.amber::before{background:linear-gradient(90deg,var(--amber),transparent);}
+.metric-label{font-size:0.72rem;color:var(--gray);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.5rem;font-weight:600;}
+.metric-value{font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;color:var(--white);line-height:1;}
+.metric-value.cyan{color:var(--cyan);}
+.metric-value.green{color:var(--green);}
+.metric-value.amber{color:var(--amber);}
+.metric-sub{font-size:0.75rem;color:var(--gray);margin-top:0.35rem;}
+.metric-badge{display:inline-block;background:rgba(0,229,160,0.15);color:var(--green);font-size:0.68rem;font-weight:700;padding:0.15rem 0.5rem;border-radius:4px;margin-top:0.4rem;}
+.metric-badge.down{background:rgba(255,75,107,0.12);color:var(--red);}
+section{padding:5rem 2rem;}
+.container{max-width:1100px;margin:0 auto;}
+.section-eyebrow{font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--cyan);margin-bottom:0.75rem;}
+.section-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.8rem,3.5vw,2.5rem);font-weight:700;letter-spacing:-0.02em;margin-bottom:1rem;}
+.section-sub{color:var(--gray-light);font-size:1rem;max-width:620px;line-height:1.7;margin-bottom:3rem;}
+.divider{width:48px;height:3px;background:var(--cyan);border-radius:2px;margin-bottom:1.5rem;}
+.snapshot{background:var(--card);border-top:1px solid var(--cyan-border);border-bottom:1px solid var(--cyan-border);padding:2rem;}
+.snapshot-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center;}
+.snap-num{font-family:'Space Grotesk',sans-serif;font-size:2.2rem;font-weight:700;color:var(--cyan);}
+.snap-label{font-size:0.82rem;color:var(--gray);margin-top:0.25rem;}
+.why{background:linear-gradient(135deg,#0D1525 0%,#0A0F1E 100%);}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.why-card{background:var(--card);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:1.75rem;transition:all 0.3s;}
+.why-card:hover{border-color:var(--cyan-border);transform:translateY(-4px);}
+.why-icon{font-size:2rem;margin-bottom:1rem;}
+.why-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.05rem;font-weight:600;margin-bottom:0.75rem;}
+.why-card p{font-size:0.88rem;color:var(--gray-light);line-height:1.7;}
+.why-card .highlight{color:var(--cyan);font-weight:600;}
+.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.impact-card{background:var(--card);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:1.75rem;transition:all 0.3s;}
+.impact-card:hover{border-color:var(--cyan-border);transform:translateY(-3px);}
+.impact-domain{font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:0.75rem;}
+.impact-stat{font-family:'Space Grotesk',sans-serif;font-size:2.4rem;font-weight:700;color:var(--white);line-height:1;margin-bottom:0.4rem;}
+.impact-stat span{color:var(--green);}
+.impact-desc{font-size:0.85rem;color:var(--gray-light);line-height:1.6;}
+.impact-tag{display:inline-block;background:var(--cyan-dim);color:var(--cyan);font-size:0.7rem;font-weight:600;padding:0.2rem 0.6rem;border-radius:4px;margin-top:0.75rem;}
+.timeline{position:relative;padding-left:2rem;}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--cyan),transparent);}
+.timeline-item{position:relative;margin-bottom:3rem;padding-left:2rem;}
+.timeline-item::before{content:'';position:absolute;left:-2.45rem;top:0.4rem;width:12px;height:12px;background:var(--cyan);border-radius:50%;box-shadow:0 0 0 4px var(--navy);}
+.timeline-header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:0.5rem;}
+.timeline-company{font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);}
+.timeline-date{background:var(--cyan-dim);border:1px solid var(--cyan-border);color:var(--cyan);font-size:0.75rem;font-weight:600;padding:0.25rem 0.75rem;border-radius:100px;white-space:nowrap;}
+.timeline-role{font-size:0.9rem;color:var(--cyan);font-weight:500;margin-bottom:0.25rem;}
+.timeline-project{font-size:0.82rem;color:var(--gray);margin-bottom:1rem;}
+.timeline-bullets{list-style:none;display:flex;flex-direction:column;gap:0.6rem;}
+.timeline-bullets li{font-size:0.88rem;color:var(--gray-light);padding-left:1.2rem;position:relative;line-height:1.6;}
+.timeline-bullets li::before{content:'▸';position:absolute;left:0;color:var(--cyan);font-size:0.75rem;top:0.15rem;}
+.timeline-bullets li strong{color:var(--white);}
+.tl-badge{display:inline-block;background:rgba(255,184,0,0.12);color:var(--amber);font-size:0.7rem;font-weight:700;padding:0.15rem 0.5rem;border-radius:4px;margin-left:0.4rem;}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.skill-group{background:var(--card);border:1px solid rgba(255,255,255,0.06);border-radius:14px;padding:1.5rem;}
+.skill-group h3{font-family:'Space Grotesk',sans-serif;font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--cyan);margin-bottom:1rem;}
+.skill-tags{display:flex;flex-wrap:wrap;gap:0.5rem;}
+.skill-tag{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:0.35rem 0.75rem;font-size:0.8rem;color:var(--gray-light);font-weight:500;transition:all 0.2s;}
+.skill-tag:hover{border-color:var(--cyan);color:var(--cyan);background:var(--cyan-dim);}
+.skill-tag.primary{border-color:var(--cyan-border);color:var(--cyan);background:var(--cyan-dim);}
+.certs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.cert-card{background:var(--card);border:1px solid var(--cyan-border);border-radius:14px;padding:1.75rem;display:flex;gap:1.25rem;align-items:flex-start;transition:all 0.3s;}
+.cert-card:hover{transform:translateY(-3px);border-color:var(--cyan);}
+.cert-icon{font-size:2.5rem;flex-shrink:0;}
+.cert-body h3{font-family:'Space Grotesk',sans-serif;font-size:1rem;font-weight:700;margin-bottom:0.35rem;}
+.cert-body p{font-size:0.82rem;color:var(--gray);}
+.cert-badge{display:inline-block;background:rgba(0,229,160,0.12);color:var(--green);font-size:0.7rem;font-weight:700;padding:0.2rem 0.6rem;border-radius:4px;margin-top:0.5rem;}
+.contact{background:linear-gradient(135deg,#0D1525 0%,#0A0F1E 100%);text-align:center;}
+.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem;}
+.contact-btn{display:flex;flex-direction:column;align-items:center;gap:0.6rem;background:var(--card);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:1.5rem 1rem;text-decoration:none;color:var(--white);transition:all 0.3s;}
+.contact-btn:hover{transform:translateY(-4px);}
+.contact-btn.email:hover{border-color:#EA4335;box-shadow:0 8px 24px rgba(234,67,53,0.2);}
+.contact-btn.whatsapp:hover{border-color:#25D366;box-shadow:0 8px 24px rgba(37,211,102,0.2);}
+.contact-btn.call:hover{border-color:var(--cyan);box-shadow:0 8px 24px rgba(0,212,255,0.2);}
+.contact-btn.linkedin:hover{border-color:#0A66C2;box-shadow:0 8px 24px rgba(10,102,194,0.2);}
+.contact-icon{font-size:2rem;}
+.contact-label{font-size:0.82rem;font-weight:600;}
+.contact-value{font-size:0.75rem;color:var(--gray);}
+.download-section{margin-top:3rem;}
+.download-btn{display:inline-flex;align-items:center;gap:0.6rem;background:linear-gradient(135deg,var(--cyan),#0090ff);color:var(--navy);padding:0.9rem 2.5rem;border-radius:10px;font-weight:700;font-size:1rem;text-decoration:none;transition:all 0.3s;}
+.download-btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,212,255,0.4);}
+.recognition{background:var(--card);border:1px solid var(--cyan-border);border-radius:14px;padding:2rem;display:flex;align-items:center;gap:1.5rem;margin-top:3rem;}
+.recog-icon{font-size:3rem;flex-shrink:0;}
+.recog-body h3{font-family:'Space Grotesk',sans-serif;font-size:1rem;font-weight:700;margin-bottom:0.35rem;}
+.recog-body p{font-size:0.88rem;color:var(--gray-light);}
+footer{background:#070B16;border-top:1px solid rgba(255,255,255,0.06);padding:2rem;text-align:center;}
+footer p{font-size:0.82rem;color:var(--gray);}
+footer span{color:var(--cyan);}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease;}
+.reveal.visible{opacity:1;transform:none;}
+@media(max-width:768px){
+  .nav-links{display:none;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--navy-light);padding:1.5rem;gap:1.25rem;border-bottom:1px solid var(--cyan-border);}
+  .nav-links.open{display:flex;}
+  .hamburger{display:flex;}
+  .nav-cta{display:none;}
+  .hero-inner{grid-template-columns:1fr;gap:2.5rem;}
+  .snapshot-inner{grid-template-columns:1fr 1fr;}
+  .why-grid{grid-template-columns:1fr;}
+  .impact-grid{grid-template-columns:1fr;}
+  .skills-grid{grid-template-columns:1fr;}
+  .certs-grid{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">AG // Perf Engineering</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#impact">Impact</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="mailto:ashwitashah18@gmail.com" class="nav-cta">Hire Me</a>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+
+<section class="hero" id="about">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">Open to Senior Roles</div>
+      <h1>Senior Performance<br/><span>Engineer</span></h1>
+      <p class="hero-sub">I don't just run tests — I stop bad releases, fix memory leaks before production, test AI systems under real load, and own the performance story from NFR to go-live. 8+ years across healthcare, payments & travel.</p>
+      <div class="hero-tags">
+        <span class="tag">LoadRunner</span><span class="tag">JMeter</span><span class="tag">AppDynamics</span>
+        <span class="tag">Grafana</span><span class="tag">Azure OpenAI</span><span class="tag">GCP</span>
+        <span class="tag">AWS</span><span class="tag">ISTQB® Certified</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">📩 Get In Touch</a>
+        <a href="#experience" class="btn-ghost">View Experience ↓</a>
+      </div>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric-card">
+        <div class="metric-label">p95 Response Time</div>
+        <div class="metric-value cyan" data-count-from="2500" data-count-to="2000" data-suffix="ms">2500ms</div>
+        <div class="metric-sub">Checkout API · CVS</div>
+        <div class="metric-badge down">▼ 20% Faster</div>
+      </div>
+      <div class="metric-card green">
+        <div class="metric-label">GC Pause Time</div>
+        <div class="metric-value green" data-count-from="1200" data-count-to="50" data-suffix="ms">1200ms</div>
+        <div class="metric-sub">Payment Gateway · TCS</div>
+        <div class="metric-badge">▼ 96% Drop</div>
+      </div>
+      <div class="metric-card amber">
+        <div class="metric-label">AI Chatbot TTFT</div>
+        <div class="metric-value amber" data-count-from="4000" data-count-to="1200" data-suffix="ms">4000ms</div>
+        <div class="metric-sub">Azure OpenAI · CVS</div>
+        <div class="metric-badge">▼ 70% Faster</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Experience</div>
+        <div class="metric-value cyan" data-count-from="0" data-count-to="8" data-suffix="+">0</div>
+        <div class="metric-sub">Years · 3 Domains</div>
+        <div class="metric-badge">Senior Level</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="snapshot">
+  <div class="snapshot-inner">
+    <div class="snap-item reveal"><div class="snap-num">8+</div><div class="snap-label">Years in Performance Engineering</div></div>
+    <div class="snap-item reveal"><div class="snap-num">3</div><div class="snap-label">Enterprise Domains (Healthcare, Payments, Travel)</div></div>
+    <div class="snap-item reveal"><div class="snap-num">2</div><div class="snap-label">ISTQB® Certifications</div></div>
+    <div class="snap-item reveal"><div class="snap-num">1</div><div class="snap-label">Production Release Blocked — Right Call, Right Time</div></div>
+  </div>
+</div>
+
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-eyebrow reveal">Why Hire Me</div>
+    <h2 class="section-title reveal">Not just a tester.<br/>A performance owner.</h2>
+    <div class="divider reveal"></div>
+    <p class="section-sub reveal">Most performance engineers report results. I own them — from NFR definition to client sign-off to blocking a release when the data says no.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🔬</div>
+        <h3>Deep Root Cause Analysis</h3>
+        <p>I go beyond threshold breaches. I've captured <span class="highlight">heap dumps mid-test using jcmd</span>, analyzed ThreadLocal memory leaks in Eclipse MAT, traced DB connection pool exhaustion through APM logs, and identified Azure OpenAI TPM/RPM throttling under concurrent load — then handed exact evidence to the dev team.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🚦</div>
+        <h3>Go/No-Go Authority</h3>
+        <p>I've issued a formal <span class="highlight">NO-GO on a production release</span> when p90 response times breached 125% of NFR thresholds — held it for a week through fix and multi-cycle verification. I present findings to architects and client stakeholders, not just QA leads.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🤖</div>
+        <h3>AI/LLM Performance Testing</h3>
+        <p>I've performance-tested a <span class="highlight">CVS AI chatbot on Azure OpenAI (GPT-4o/GPT-4 mini + ChromaDB)</span> — discovered HTTP 429 rate limit throttling causing TTFT to spike 4+ seconds under concurrent hospital employee load, and validated the fix to 1.2s TTFT with 99.9% uptime.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">📐</div>
+        <h3>NFR Strategy Ownership</h3>
+        <p>I author Performance Test Strategy and NFR documentation from scratch — defining SLA thresholds for response time, throughput, error rate, and concurrency — and <span class="highlight">secure formal client sign-off</span> from solution architects before a single test runs.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">☁️</div>
+        <h3>Multi-Cloud Observability</h3>
+        <p>Hands-on across <span class="highlight">AWS (EC2, S3), Azure Monitor, and GCP</span> — including Cloud Logging, BigQuery, Cloud Trace, and Airflow DAG log analysis for batch pipeline performance validation at scale.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🎯</div>
+        <h3>Senior Mindset, Proven Delivery</h3>
+        <p>ISTQB® certified in Performance Testing. Recognized by Cognizant's NFT Center of Excellence. I mentor junior engineers, lead sprint-wise stakeholder reviews, and <span class="highlight">treat every release as a reputation on the line</span>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="impact">
+  <div class="container">
+    <div class="section-eyebrow reveal">Measurable Impact</div>
+    <h2 class="section-title reveal">Numbers that matter<br/>to engineering teams.</h2>
+    <div class="divider reveal"></div>
+    <div class="impact-grid">
+      <div class="impact-card reveal">
+        <div class="impact-domain">CVS · Healthcare</div>
+        <div class="impact-stat">2.5s<span>→2.0s</span></div>
+        <div class="impact-desc">Reduced p95 checkout API response time by 20% — identified DB connection pool exhaustion via thread dump analysis; fix: composite index + Redis caching layer.</div>
+        <div class="impact-tag">DB Optimization · Redis Cache</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="impact-domain">CVS · AI Chatbot (Azure OpenAI)</div>
+        <div class="impact-stat">4s<span>→1.2s</span></div>
+        <div class="impact-desc">Discovered Azure OpenAI TPM/RPM rate limit throttling causing TTFT to spike 4+ seconds under concurrent hospital load. Validated fix to 1.2s TTFT with 99.9% uptime SLA.</div>
+        <div class="impact-tag">LLM Performance · Azure OpenAI</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="impact-domain">CVS · Production Release</div>
+        <div class="impact-stat">NO<span>-GO</span></div>
+        <div class="impact-desc">Blocked a scheduled production release when p90 API response times hit 4.5s against a 2s NFR (125% breach). Release held 1 week for fix + multi-cycle spike and load verification.</div>
+        <div class="impact-tag">Stakeholder Decision · Risk Prevention</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="impact-domain">Travel Port · Payments</div>
+        <div class="impact-stat">1.2s<span>→50ms</span></div>
+        <div class="impact-desc">Eliminated JVM GC pause spike in payment routing microservice — traced ThreadLocal memory leak to missing .remove() in telemetry interceptor via jcmd + Eclipse MAT.</div>
+        <div class="impact-tag">JVM Internals · Eclipse MAT</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="impact-domain">Travel Port · Capacity</div>
+        <div class="impact-stat">10M<span>+</span></div>
+        <div class="impact-desc">Certified payment platform for 10M+ daily transactions at 800 TPS holiday peak — via 24-hour endurance testing and heap dump analysis before OOM breach.</div>
+        <div class="impact-tag">800 TPS · Endurance Testing</div>
+      </div>
+      <div class="impact-card reveal">
+        <div class="impact-domain">Infosys · Enterprise</div>
+        <div class="impact-stat">50<span>+</span></div>
+        <div class="impact-desc">Built and maintained 50+ performance test scripts across Mercedes-Benz USA and Johnson Controls enterprise platforms over 3.5 years of consistent delivery.</div>
+        <div class="impact-tag">LoadRunner · Enterprise Scale</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="background:linear-gradient(135deg,#0D1525 0%,#0A0F1E 100%);">
+  <div class="container">
+    <div class="section-eyebrow reveal">Work Experience</div>
+    <h2 class="section-title reveal">8 years. 3 companies.<br/>3 domains. Real impact.</h2>
+    <div class="divider reveal"></div>
+    <div class="timeline reveal">
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <div>
+            <div class="timeline-company">Cognizant</div>
+            <div class="timeline-role">Project Associate — Performance Engineering</div>
+            <div class="timeline-project">📋 CVS Health — Enterprise Healthcare Platform</div>
+          </div>
+          <div class="timeline-date">Apr 2024 – Present</div>
+        </div>
+        <ul class="timeline-bullets">
+          <li>Authored and owned <strong>Performance Test Strategy & NFR documentation</strong> — defined SLA thresholds for response time, throughput, error rate, and concurrency; secured formal sign-off from client stakeholders and solution architects</li>
+          <li>Issued formal <strong>NO-GO recommendation</strong> blocking a production release — p90 breached <strong>4.5s vs 2s NFR (125% violation)</strong> across 3–4 backend APIs; held release 1 week, executed spike + load verification cycles before GO <span class="tl-badge">🚦 Release Blocked</span></li>
+          <li>Traced checkout API <strong>p95 from 2.5s → 2.0s (20% improvement)</strong> — identified DB connection pool exhaustion via thread dump + APM log analysis; fix: composite DB index + Redis caching layer, eliminating DB CPU saturation under peak load</li>
+          <li>Performance-tested CVS internal <strong>AI employee chatbot (Azure OpenAI GPT-4o/GPT-4 mini + ChromaDB vector DB)</strong> — simulated concurrent hospital employee load and validated TTFT SLA under shift-change peak conditions <span class="tl-badge">🤖 AI Testing</span></li>
+          <li>Identified critical <strong>Azure OpenAI TPM/RPM rate limit throttling</strong> — HTTP 429 errors spiked TTFT to <strong>4+ seconds</strong> under concurrent load; escalated to architecture team with full APM evidence and load test logs</li>
+          <li>Validated post-fix deployment confirming <strong>TTFT reduced to 1.2s</strong> and <strong>99.9% uptime SLA maintained</strong> after Redis semantic caching and fallback routing — re-certified under full concurrent load</li>
+          <li>Analyzed <strong>Apache Airflow DAG logs on GCP Cloud Logging</strong> — extracted pass/fail ratios across distributed batch pipeline tasks to confirm data processing integrity under test conditions</li>
+          <li>Configured <strong>Jenkins CI/CD pipeline</strong> with LoadRunner SLA gates — automated breach detection and report distribution to Dev and DevOps stakeholders</li>
+          <li>Presented sprint-wise results, bottleneck analysis, and go/no-go decisions to <strong>client stakeholders, architects, and PMs</strong> — influencing release decisions across the engagement</li>
+          <li>Monitored system health using <strong>Grafana, Splunk, AppDynamics</strong>; SQL deep-dive for data-layer bottleneck identification; GitHub Copilot and GenAI tools for log analysis and scripting</li>
+          <li>Mentored junior engineers on APM tooling and root cause methodology — led knowledge-sharing sessions and reviewed team test plans</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <div>
+            <div class="timeline-company">TCS</div>
+            <div class="timeline-role">Test Analyst — Performance Engineering</div>
+            <div class="timeline-project">📋 Travel Port USA — B2B Payment Gateway</div>
+          </div>
+          <div class="timeline-date">Feb 2022 – Mar 2024</div>
+        </div>
+        <ul class="timeline-bullets">
+          <li>Owned end-to-end <strong>NFR definition and test strategy</strong> for high-volume B2B payment gateway — certified platform for <strong>10M+ transactions/day</strong> at holiday peak</li>
+          <li>Detected critical <strong>JVM memory leak</strong> during 24-hour endurance test at <strong>800 TPS</strong> — root caused to uncollected TransactionContext objects in ThreadLocal map (missing .remove() in telemetry interceptor's finally block) <span class="tl-badge">🔬 Deep RCA</span></li>
+          <li>Captured <strong>heap dump via jcmd</strong> mid-test before OOM breach; analyzed retention path in <strong>Eclipse MAT</strong> — documented exact code location, same-sprint fix delivered</li>
+          <li><strong>GC pause times dropped from 1.2s → under 50ms</strong> post-fix — JVM heap stabilized into sawtooth pattern, HTTP 504 errors on upstream payment dependencies eliminated</li>
+          <li>Prevented production memory exhaustion ahead of <strong>holiday traffic peak</strong>, protecting platform revenue stability</li>
+          <li>Presented sprint-wise findings and go/no-go decisions to client stakeholders and solution architects</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <div>
+            <div class="timeline-company">Infosys</div>
+            <div class="timeline-role">Test Engineer — Performance Engineering</div>
+            <div class="timeline-project">📋 Mercedes-Benz USA & Johnson Controls</div>
+          </div>
+          <div class="timeline-date">May 2018 – Jan 2022</div>
+        </div>
+        <ul class="timeline-bullets">
+          <li>Developed and maintained <strong>50+ LoadRunner performance test scripts</strong> across Mercedes-Benz USA and Johnson Controls enterprise platforms</li>
+          <li>Designed workload models and test scenarios simulating real-world behavior across <strong>load, stress, and endurance</strong> test types</li>
+          <li>Monitored using <strong>AppDynamics</strong> — tracked response time degradation, CPU spikes, memory trends, and throughput drops; prepared reports with executive summaries and go/no-go recommendations</li>
+          <li>Supported <strong>multiple successful production deployments</strong> through pre-release performance validation over 3.5 years across two enterprise clients</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-eyebrow reveal">Technical Skills</div>
+    <h2 class="section-title reveal">Tools I trust<br/>under production pressure.</h2>
+    <div class="divider reveal"></div>
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h3>⚡ Performance Testing</h3>
+        <div class="skill-tags">
+          <span class="skill-tag primary">LoadRunner</span><span class="skill-tag primary">HTTP/HTML Scripts</span>
+          <span class="skill-tag primary">TruClient</span><span class="skill-tag primary">Performance Center</span>
+          <span class="skill-tag primary">JMeter</span><span class="skill-tag">Parameterization</span>
+          <span class="skill-tag">Correlation</span><span class="skill-tag">Distributed Testing</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>📊 Monitoring & Observability</h3>
+        <div class="skill-tags">
+          <span class="skill-tag primary">Grafana</span><span class="skill-tag primary">Splunk</span>
+          <span class="skill-tag primary">AppDynamics</span><span class="skill-tag primary">Eclipse MAT</span>
+          <span class="skill-tag">Thread Dump Analysis</span><span class="skill-tag">Heap Dump (jcmd)</span>
+          <span class="skill-tag">APM Log Analysis</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>☁️ Cloud & Infrastructure</h3>
+        <div class="skill-tags">
+          <span class="skill-tag primary">AWS EC2, S3</span><span class="skill-tag primary">Azure Monitor</span>
+          <span class="skill-tag primary">Azure OpenAI</span><span class="skill-tag primary">GCP Cloud Logging</span>
+          <span class="skill-tag primary">GCP BigQuery</span><span class="skill-tag">Cloud Monitoring</span>
+          <span class="skill-tag">Cloud Trace</span><span class="skill-tag">Airflow DAG Analysis</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3>🤖 AI & DevOps</h3>
+        <div class="skill-tags">
+          <span class="skill-tag primary">Azure OpenAI GPT-4o</span><span class="skill-tag primary">ChromaDB</span>
+          <span class="skill-tag primary">LLM Performance Testing</span><span class="skill-tag primary">GitHub Copilot</span>
+          <span class="skill-tag primary">Jenkins</span><span class="skill-tag">GenAI Tools</span>
+          <span class="skill-tag">RAG</span><span class="skill-tag">SQL</span><span class="skill-tag">Python</span><span class="skill-tag">Git</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(135deg,#0D1525 0%,#0A0F1E 100%);">
+  <div class="container">
+    <div class="section-eyebrow reveal">Certifications</div>
+    <h2 class="section-title reveal">Formally validated.</h2>
+    <div class="divider reveal"></div>
+    <div class="certs-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon">🏅</div>
+        <div class="cert-body">
+          <h3>ISTQB® Certified Tester – Performance Testing</h3>
+          <p>Specialist certification in performance test design, execution, and analysis</p>
+          <div class="cert-badge">✓ Certified</div>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🎓</div>
+        <div class="cert-body">
+          <h3>ISTQB® Certified Tester Foundation Level v4.0</h3>
+          <p>International Software Testing Qualifications Board — Foundation Level</p>
+          <div class="cert-badge">✓ Certified</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:3rem;">
+      <div class="section-eyebrow reveal">Education</div>
+      <div class="cert-card reveal" style="max-width:520px;margin-top:1rem;">
+        <div class="cert-icon">🎓</div>
+        <div class="cert-body">
+          <h3>Bachelor of Engineering</h3>
+          <p>Electronics & Telecommunication · Savitribai Phule Pune University · 2012–2016</p>
+        </div>
+      </div>
+    </div>
+    <div class="recognition reveal">
+      <div class="recog-icon">🏆</div>
+      <div class="recog-body">
+        <h3>Cognizant NFT CoE Recognition</h3>
+        <p>Recognized by Cognizant's Non-Functional Testing Center of Excellence for outstanding bottleneck analysis and on-time delivery of performance engineering milestones on the CVS enterprise engagement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-eyebrow reveal">Get In Touch</div>
+    <h2 class="section-title reveal">Ready for your next<br/>senior performance hire?</h2>
+    <div class="divider" style="margin:0 auto 1rem;"></div>
+    <p class="section-sub reveal" style="margin:0 auto;text-align:center;">Open to senior performance engineering roles at product companies. Let's talk.</p>
+    <div class="contact-grid reveal">
+      <a href="mailto:ashwitashah18@gmail.com" class="contact-btn email">
+        <div class="contact-icon">📧</div>
+        <div class="contact-label">Email</div>
+        <div class="contact-value">ashwitashah18@gmail.com</div>
+      </a>
+      <a href="https://wa.me/917057218199" class="contact-btn whatsapp" target="_blank">
+        <div class="contact-icon">💬</div>
+        <div class="contact-label">WhatsApp</div>
+        <div class="contact-value">+91-7057218199</div>
+      </a>
+      <a href="tel:+917057218199" class="contact-btn call">
+        <div class="contact-icon">📞</div>
+        <div class="contact-label">Call</div>
+        <div class="contact-value">+91-7057218199</div>
+      </a>
+      <a href="https://www.linkedin.com/in/ashwita-gandhi" class="contact-btn linkedin" target="_blank">
+        <div class="contact-icon">💼</div>
+        <div class="contact-label">LinkedIn</div>
+        <div class="contact-value">ashwita-gandhi</div>
+      </a>
+    </div>
+    <div class="download-section reveal">
+      <a href="Ashwita_Gandhi_Senior_Performance_Engineer.pdf" class="download-btn" download>⬇️ Download Full Resume</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Ashwita Gandhi · Senior Performance Engineer · Pune, IN · <span>Open to Opportunities</span></p>
+</footer>
+
+<script>
+function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
+const observer=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*80);}});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function animateCounter(el){
+  const from=parseInt(el.dataset.countFrom);
+  const to=parseInt(el.dataset.countTo);
+  const suffix=el.dataset.suffix||'';
+  const duration=1400;
+  const start=performance.now();
+  function update(now){
+    const progress=Math.min((now-start)/duration,1);
+    const ease=1-Math.pow(1-progress,3);
+    const current=Math.round(from+(to-from)*ease);
+    el.textContent=current+suffix;
+    if(progress<1)requestAnimationFrame(update);
+  }
+  requestAnimationFrame(update);
+}
+const metricObserver=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting&&e.target.dataset.countTo){animateCounter(e.target);metricObserver.unobserve(e.target);}});
+},{threshold:0.5});
+document.querySelectorAll('[data-count-to]').forEach(el=>metricObserver.observe(el));
+</script>
+</body>
+</html>
